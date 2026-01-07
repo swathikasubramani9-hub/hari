@@ -1,0 +1,5 @@
+{
+  "name": "Purchase Predictor Pro",
+  "description": "An interactive machine learning dashboard demonstrating KNN and Logistic Regression for predicting customer purchase behavior based on age and income.",
+  "requestFramePermissions": []
+}
